@@ -15,5 +15,6 @@ client = TestClient(app)
 class TestImagen(unittest.TestCase):
 
     def test_imagen(self):
-        response = client.get("/generate",)
+        response = client.get("/imagen")
+        self.assertEqual(response.status_code, 200)
         print(f"response: {response}")
